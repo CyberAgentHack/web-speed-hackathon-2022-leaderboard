@@ -14,7 +14,7 @@
     "chrome-launcher": "0.15.1",
     "config": "3.3.7",
     "fs-extra": "10.1.0",
-    "js-yaml": "4.1.0",
+    "js-yaml": "4.3.3",
     "mockdate": "^3.0.5",
     "puppeteer-core": "15.5.0",
     "yargs": "17.5.1"
